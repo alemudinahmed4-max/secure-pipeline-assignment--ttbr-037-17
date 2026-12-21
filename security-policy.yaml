@@ -1,0 +1,10 @@
+hard_gate:
+  severity: [CRITICAL, HIGH]
+  action: fail
+soft_gate:
+  severity: [MEDIUM, LOW]
+  action: warn
+exceptions:
+  - id: CVE-2020-8203
+    expired_at: 2027-01-21
+    statement: "Temporary accepted risk, review within 30 days"
