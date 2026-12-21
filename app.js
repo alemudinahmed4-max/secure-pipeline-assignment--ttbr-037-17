@@ -1,5 +1,3 @@
 const _ = require('lodash');
-const { exec } = require('child_process');
-function calc(input) { return eval(input); }
-function run(cmd) { exec(cmd); }
-module.exports = { calc, run, merge: _.merge };
+function add(a, b) { return Number(a) + Number(b); }
+module.exports = { add, merge: _.merge };
